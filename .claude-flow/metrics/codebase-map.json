@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-07-20T12:29:37.965Z",
+  "projectRoot": "C:\\laragon\\www\\goldensacks",
+  "structure": {
+    "hasPackageJson": true,
+    "hasTsConfig": true,
+    "hasClaudeConfig": true,
+    "hasClaudeFlow": true
+  },
+  "scannedAt": 1784550577966
+}
