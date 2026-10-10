@@ -12,10 +12,20 @@ export type Product = {
 
 export const products: Product[] = [
   {
+    name: "Mwea Pishori",
+    tagline: "Kenya's aromatic heirloom",
+    description:
+      "Grade 1 aromatic long grain from the Mwea irrigation scheme — the naturally fragrant, fluffy rice Kenyan households reach for pilau, biryani and everyday wali.",
+    origin: "Mwea, Kirinyaga County",
+    notes: ["Grade 1", "Naturally aromatic", "Kenyan grown"],
+    photo: PHOTOS.grainsScoop,
+    badge: "Kenyan favourite",
+  },
+  {
     name: "Golden Basmati",
     tagline: "The flagship long grain",
     description:
-      "Aged for 24 months and hand-selected, our signature basmati cooks up featherlight with an unmistakable nutty aroma.",
+      "Aged for 24 months and hand-selected, our signature basmati cooks up featherlight with an unmistakable nutty aroma — a favourite for Kenyan pilau and biryani.",
     origin: "Himalayan foothills",
     notes: ["Extra-long grain", "24-month aged", "Aromatic"],
     photo: PHOTOS.bowlSteam,
@@ -25,7 +35,7 @@ export const products: Product[] = [
     name: "Aromatic Jasmine",
     tagline: "Soft, floral, fragrant",
     description:
-      "A delicate Thai-style jasmine with a subtly sweet fragrance and a tender, slightly sticky bite — perfect for everyday feasts.",
+      "A delicate Thai-style jasmine rice with a subtly sweet fragrance and a tender, slightly sticky bite — perfect for everyday Kenyan feasts.",
     origin: "Golden fields, Southeast Asia",
     notes: ["Floral aroma", "Soft texture", "Everyday luxe"],
     photo: PHOTOS.bowlWhite,
@@ -34,7 +44,7 @@ export const products: Product[] = [
     name: "Long Grain White",
     tagline: "Clean, fluffy, versatile",
     description:
-      "Precisely milled for grains that stay separate and fluffy. The dependable canvas for any cuisine, morning to night.",
+      "Precisely milled long grain white rice that stays separate and fluffy. The dependable, all-purpose canvas for any cuisine, morning to night.",
     origin: "Sun-drenched lowlands",
     notes: ["Fluffy & separate", "Neutral profile", "All-purpose"],
     photo: PHOTOS.grainsMacro,

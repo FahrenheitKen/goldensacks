@@ -19,7 +19,7 @@ export default function About() {
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-2xl sm:aspect-square">
             <Image
               src={unsplash(PHOTOS.grainsMacro, 1100, 80)}
-              alt="Close-up of premium long-grain rice"
+              alt="Close-up of premium long grain rice grains"
               fill
               sizes="(max-width: 1024px) 100vw, 45vw"
               className="object-cover"
@@ -29,7 +29,7 @@ export default function About() {
             <div className="relative aspect-square">
               <Image
                 src={unsplash(PHOTOS.fieldTerrace, 500, 75)}
-                alt="Terraced rice fields"
+                alt="Terraced rice fields of a single-origin paddy farm"
                 fill
                 sizes="12rem"
                 className="object-cover"
@@ -52,7 +52,7 @@ export default function About() {
           <h2 className="mt-4 font-serif text-3xl font-medium leading-tight tracking-tight text-espresso text-balance sm:text-4xl lg:text-5xl">
             Three generations of{" "}
             <span className="italic text-olive">honest, patient</span> rice
-            farming.
+            farming in Kenya.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-ink/75">
             Golden Sacks began with a single family paddy and a simple belief:
@@ -62,8 +62,10 @@ export default function About() {
             you can taste.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-ink/75">
-            The result is rice worthy of its name: fragrant, uniform, and
-            traceable to the very field it came from.
+            The result is premium rice worthy of its name: the fragrance of
+            aromatic Pishori, the length of 24-month aged basmati — uniform and
+            traceable to the very field it came from, and trusted by homes,
+            hotels, restaurants and retailers across Kenya.
           </p>
 
           <ul className="mt-8 space-y-3">

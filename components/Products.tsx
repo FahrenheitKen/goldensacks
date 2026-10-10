@@ -13,11 +13,12 @@ export default function Products() {
             The Collection
           </span>
           <h2 className="mt-4 font-serif text-3xl font-medium leading-tight tracking-tight text-espresso text-balance sm:text-4xl lg:text-5xl">
-            A rice for every occasion, none of them ordinary.
+            Premium rice for every Kenyan kitchen, none of them ordinary.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-ink/70">
-            From our aged signature basmati to heirloom red cargo, each variety
-            is graded, sorted and sealed to the same uncompromising standard.
+            From Grade 1 Mwea Pishori to our aged signature basmati and
+            heirloom red cargo, each variety is graded, sorted and sealed to the
+            same uncompromising standard.
           </p>
         </Reveal>
 
@@ -28,7 +29,7 @@ export default function Products() {
                 <div className="relative aspect-[5/4] overflow-hidden">
                   <Image
                     src={unsplash(p.photo, 800, 78)}
-                    alt={`${p.name} — premium rice`}
+                    alt={`${p.name} — premium rice Kenya` }
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"

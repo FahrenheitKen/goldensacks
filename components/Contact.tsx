@@ -25,7 +25,7 @@ export default function Contact() {
             <div className="relative hidden lg:block">
               <Image
                 src={unsplash(PHOTOS.sack, 1000, 78)}
-                alt="Sacks of premium Golden Sacks rice"
+                alt="Sacks of premium Golden Sacks rice ready for delivery in Kenya"
                 fill
                 sizes="(max-width: 1024px) 0px, 40vw"
                 className="object-cover"
@@ -97,7 +97,7 @@ export default function Contact() {
                       label="Phone"
                       name="phone"
                       type="tel"
-                      placeholder="+1 555 000 1234"
+                      placeholder="+254 700 000 000"
                     />
                   </div>
 

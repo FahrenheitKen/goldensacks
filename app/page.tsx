@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Products from "@/components/Products";
 import Process from "@/components/Process";
 import WhyUs from "@/components/WhyUs";
+import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -19,6 +20,7 @@ export default function Home() {
         <Products />
         <Process />
         <WhyUs />
+        <Faq />
         <Contact />
       </main>
       <Footer />

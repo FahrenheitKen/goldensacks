@@ -20,7 +20,8 @@ export default function WhyUs() {
             <p className="text-lg leading-relaxed text-ink/70">
               We measure quality in traceability, aroma and trust — not just
               price. From regenerative fields to chef-grade sorting, here&apos;s
-              what sets every Golden Sack apart.
+              what makes Golden Sacks one of Kenya&apos;s most trusted rice
+              suppliers.
             </p>
           </Reveal>
         </div>

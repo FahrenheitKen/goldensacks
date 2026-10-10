@@ -9,6 +9,7 @@ const links = [
   { href: "#products", label: "Rice" },
   { href: "#process", label: "Field to Sack" },
   { href: "#why", label: "Why Golden Sacks" },
+  { href: "#faq", label: "FAQs" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -46,11 +47,11 @@ export default function Navbar() {
         >
           <Image
             src="/logo.png"
-            alt="Golden Sacks Entreprises"
+            alt="Golden Sacks — Premium Rice Supplier in Kenya"
             width={490}
             height={340}
             priority
-            className="h-[109px] w-auto"
+            className="h-[98px] w-auto"
           />
         </a>
 

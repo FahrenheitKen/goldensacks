@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-10">
         <Image
           src={unsplash(PHOTOS.heroField, 2000, 75)}
-          alt="Lush terraced rice paddies at golden hour"
+          alt="Lush terraced rice paddies at golden hour — rice farming in Kenya"
           fill
           priority
           sizes="100vw"
@@ -30,15 +30,16 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-6 font-serif text-4xl font-medium leading-[1.05] tracking-tight text-cream text-balance sm:text-5xl lg:text-6xl xl:text-7xl">
-            Every grain,{" "}
+            Premium rice in Kenya,{" "}
             <span className="gold-gradient-text italic">worth its weight</span>{" "}
             in gold.
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/85">
-            Golden Sacks brings you sustainably farmed, expertly milled premium
-            rice — from single-origin paddies to your table, with the aroma and
-            flavour of harvest day sealed in every sack.
+            Golden Sacks supplies sustainably farmed, expertly milled premium
+            Pishori, basmati, jasmine and long grain rice across Kenya — from
+            single-origin paddies to your table, with the aroma and flavour of
+            harvest day sealed in every sack.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -82,7 +83,7 @@ export default function Hero() {
               <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
                 <Image
                   src={unsplash(PHOTOS.bowlSteam, 900, 80)}
-                  alt="A steaming bowl of premium Golden Sacks rice"
+                  alt="A steaming bowl of premium Golden Sacks basmati rice"
                   fill
                   sizes="(max-width: 1024px) 0px, 24rem"
                   className="object-cover"

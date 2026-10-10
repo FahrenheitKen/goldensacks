@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(pm2 start *)",
+      "Bash(pm2 save *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://127.0.0.1:3005/)",
+      "Bash(pm2 describe *)",
+      "Bash(sudo cp /tmp/claude-1000/-var-www-goldensacks/c869ad8f-f56b-406e-8cfa-b4e89745e69f/scratchpad/goldensacks.conf /etc/nginx/sites-available/goldensacks.firmly.co.ke)",
+      "Bash(sudo ln -sf /etc/nginx/sites-available/goldensacks.firmly.co.ke /etc/nginx/sites-enabled/goldensacks.firmly.co.ke)",
+      "Bash(sudo nginx -t)",
+      "Bash(sudo systemctl reload nginx)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" -H \"Host: goldensacks.firmly.co.ke\" http://127.0.0.1/)",
+      "Read(//etc/nginx/sites-enabled/**)",
+      "Bash(curl -s -D - -o /dev/null -H \"Host: goldensacks.firmly.co.ke\" http://127.0.0.1/)",
+      "Bash(sudo tail -3 /var/log/nginx/goldensacks_access.log)",
+      "Bash(sudo tail -3 /var/log/nginx/goldensacks_error.log)",
+      "Bash(sudo certbot --nginx -d goldensacks.firmly.co.ke --non-interactive --redirect --keep-until-expiring --agree-tos -m imanikkenzo@gmail.com)",
+      "Bash(curl -s -o /dev/null -w \"HTTPS %{http_code}\\\\n\" https://goldensacks.firmly.co.ke/ --resolve goldensacks.firmly.co.ke:443:127.0.0.1)",
+      "Bash(curl -s -o /dev/null -w \"HTTP->%{http_code} Location:%{redirect_url}\\\\n\" -H \"Host: goldensacks.firmly.co.ke\" http://127.0.0.1/)",
+      "Bash(openssl s_client -connect 127.0.0.1:443 -servername goldensacks.firmly.co.ke)",
+      "Bash(openssl x509 *)",
+      "Bash(systemctl is-enabled *)",
+      "Bash(curl -s -o /dev/null -w \"external HTTPS %{http_code}\\\\n\" https://goldensacks.firmly.co.ke/ --max-time 10)",
+      "Bash(dig +short www.goldensacks.firmly.co.ke @8.8.8.8)",
+      "Bash(getent hosts *)",
+      "Bash(sudo certbot --nginx -d goldensacks.firmly.co.ke -d www.goldensacks.firmly.co.ke --expand --non-interactive --redirect --keep-until-expiring)",
+      "Bash(sudo certbot certificates)",
+      "Bash(curl -s -o /dev/null -w \"HTTPS %{http_code}\\\\n\" https://goldensacks.firmly.co.ke/ --max-time 10)",
+      "Bash(pm2 reload *)"
+    ]
+  }
+}
