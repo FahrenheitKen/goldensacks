@@ -1,32 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
+import { products } from "@/lib/data";
+import { CONTACT, SITE_LEGAL_NAME } from "@/lib/site";
 
 const columns = [
   {
     title: "Rice",
     links: [
-      { label: "Golden Basmati", href: "#products" },
-      { label: "Aromatic Jasmine", href: "#products" },
-      { label: "Long Grain White", href: "#products" },
-      { label: "Wholesome Brown", href: "#products" },
+      { label: "All rice varieties", href: "/rice" },
+      ...products.slice(0, 5).map((p) => ({
+        label: p.name,
+        href: `/rice/${p.slug}`,
+      })),
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "Our Story", href: "#about" },
-      { label: "Field to Sack", href: "#process" },
-      { label: "Why Golden Sacks", href: "#why" },
-      { label: "Contact", href: "#contact" },
+      { label: "Our Story", href: "/#about" },
+      { label: "Field to Sack", href: "/#process" },
+      { label: "Why Golden Sacks", href: "/#why" },
+      { label: "Rice Guides", href: "/guides" },
+      { label: "Delivery Locations", href: "/locations" },
+      { label: "Site Map", href: "/sitemap" },
+      { label: "Contact", href: "/#contact" },
     ],
   },
   {
     title: "Support",
     links: [
-      { label: "Order Samples", href: "#contact" },
-      { label: "Wholesale Enquiries", href: "#contact" },
-      { label: "FAQs", href: "#faq" },
-      { label: "Contact", href: "#contact" },
+      { label: "Order Samples", href: "/#contact" },
+      { label: "Wholesale Enquiries", href: "/#contact" },
+      { label: "FAQs", href: "/#faq" },
+      { label: "Privacy", href: "/privacy" },
+      { label: "Terms", href: "/terms" },
     ],
   },
 ];
@@ -37,7 +44,7 @@ export default function Footer() {
       <div className="container-x py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <a href="#top" className="inline-flex items-center rounded-xl bg-cream/95 px-3 py-2">
+            <Link href="/" className="inline-flex items-center rounded-xl bg-cream/95 px-3 py-2">
               <Image
                 src="/logo.png"
                 alt="Golden Sacks — Premium Rice Supplier in Kenya"
@@ -45,30 +52,28 @@ export default function Footer() {
                 height={340}
                 className="h-[86px] w-auto"
               />
-            </a>
+            </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-cream/60">
               Premium, single-origin rice — sustainably farmed, expertly milled,
               and sealed with pride since 1962.
             </p>
             <address className="mt-5 not-italic text-sm leading-relaxed text-cream/60">
-              <p className="font-semibold text-cream/80">
-                Golden Sacks Entreprises
-              </p>
+              <p className="font-semibold text-cream/80">{SITE_LEGAL_NAME}</p>
               <p>Nairobi, Kenya</p>
               <p>
                 <a
-                  href="tel:+254700000000"
+                  href={`tel:${CONTACT.phone}`}
                   className="transition-colors hover:text-gold"
                 >
-                  +254 700 000 000
+                  {CONTACT.phoneDisplay}
                 </a>
               </p>
               <p>
                 <a
-                  href="mailto:sales@goldensack.co.ke"
+                  href={`mailto:${CONTACT.email}`}
                   className="transition-colors hover:text-gold"
                 >
-                  sales@goldensack.co.ke
+                  {CONTACT.email}
                 </a>
               </p>
             </address>
@@ -83,12 +88,12 @@ export default function Footer() {
                 <ul className="mt-4 space-y-2.5">
                   {col.links.map((l) => (
                     <li key={l.label}>
-                      <a
+                      <Link
                         href={l.href}
                         className="text-sm text-cream/60 transition-colors hover:text-gold"
                       >
                         {l.label}
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -106,7 +111,10 @@ export default function Footer() {
             <Link href="/terms" className="transition-colors hover:text-gold">
               Terms
             </Link>
-            <Link href="#process" className="transition-colors hover:text-gold">
+            <Link href="/sitemap" className="transition-colors hover:text-gold">
+              Sitemap
+            </Link>
+            <Link href="/#process" className="transition-colors hover:text-gold">
               Traceability
             </Link>
           </div>

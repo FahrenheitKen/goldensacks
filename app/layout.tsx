@@ -1,7 +1,33 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import StructuredData from "@/components/StructuredData";
+import { SITE_URL, SITE_NAME } from "@/lib/site";
 import "./globals.css";
+
+export const viewport: Viewport = {
+  themeColor: "#fbf6ec",
+  colorScheme: "light",
+};
+
+/**
+ * Search-engine ownership verification. Provide the codes via environment
+ * variables (e.g. in .env.local or your host dashboard) and the matching meta
+ * tags are emitted automatically:
+ *   NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION — Google Search Console
+ *   NEXT_PUBLIC_BING_SITE_VERIFICATION   — Bing Webmaster Tools
+ */
+const verification = {
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : {}),
+  ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+    ? {
+        other: {
+          "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
+        },
+      }
+    : {}),
+};
 
 const display = Fraunces({
   variable: "--font-display",
@@ -19,7 +45,8 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://goldensack.co.ke"),
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
   title: {
     default: "Golden Sacks | Pishori & Basmati Rice Supplier Kenya",
     template: "%s | Golden Sacks Kenya",
@@ -49,10 +76,13 @@ export const metadata: Metadata = {
     "rice wholesalers Nairobi",
     "25kg rice Kenya",
     "rice delivery Nairobi",
+    "goldensacks",
+    "golden sacks rice",
   ].join(", "),
   authors: [{ name: "Golden Sacks Entreprises" }],
-  creator: "Golden Sacks",
+  creator: SITE_NAME,
   publisher: "Golden Sacks Entreprises",
+  ...(Object.keys(verification).length > 0 ? { verification } : {}),
   formatDetection: {
     email: false,
     address: false,
@@ -75,11 +105,11 @@ export const metadata: Metadata = {
       "Kenya's leading premium rice supplier — Mwea Pishori, basmati, jasmine & long grain rice. Wholesale supply for hotels, restaurants, caterers & retailers across Nairobi, Mombasa & Kisumu.",
     type: "website",
     locale: "en_KE",
-    url: "https://goldensack.co.ke",
+    url: SITE_URL,
     siteName: "Golden Sacks Kenya",
     images: [
       {
-        url: "https://goldensack.co.ke/logo.png",
+        url: `${SITE_URL}/logo.png`,
         width: 490,
         height: 340,
         alt: "Golden Sacks - Premium Rice Supplier Kenya",
@@ -91,10 +121,10 @@ export const metadata: Metadata = {
     title: "Golden Sacks | Pishori & Basmati Rice Kenya",
     description:
       "Premium rice supplier in Kenya. Mwea Pishori, Basmati, Jasmine & Long Grain rice. Wholesale and retail orders welcome.",
-    images: ["https://goldensack.co.ke/logo.png"],
+    images: [`${SITE_URL}/logo.png`],
   },
   alternates: {
-    canonical: "https://goldensack.co.ke",
+    canonical: SITE_URL,
   },
   icons: {
     icon: "/favicon.ico",

@@ -2,15 +2,16 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { MenuIcon, CloseIcon } from "./Icons";
 
 const links = [
-  { href: "#about", label: "Our Story" },
-  { href: "#products", label: "Rice" },
-  { href: "#process", label: "Field to Sack" },
-  { href: "#why", label: "Why Golden Sacks" },
-  { href: "#faq", label: "FAQs" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#about", label: "Our Story" },
+  { href: "/rice", label: "Rice" },
+  { href: "/guides", label: "Guides" },
+  { href: "/#process", label: "Field to Sack" },
+  { href: "/#faq", label: "FAQs" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
@@ -40,8 +41,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-x flex items-center justify-between py-4">
-        <a
-          href="#top"
+        <Link
+          href="/"
           className="flex items-center"
           aria-label="Golden Sacks home"
         >
@@ -53,27 +54,27 @@ export default function Navbar() {
             priority
             className="h-[98px] w-auto"
           />
-        </a>
+        </Link>
 
         <div className="hidden items-center gap-8 md:flex">
           {links.map((l) => (
-            <a
+            <Link
               key={l.href}
               href={l.href}
               className="group relative text-sm font-medium text-espresso/80 transition-colors hover:text-espresso"
             >
               {l.label}
               <span className="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-gold transition-all duration-300 group-hover:w-full" />
-            </a>
+            </Link>
           ))}
         </div>
 
-        <a
-          href="#contact"
+        <Link
+          href="/#contact"
           className="hidden rounded-full bg-espresso px-5 py-2.5 text-sm font-semibold text-cream shadow-lg shadow-espresso/20 transition-all hover:bg-gold hover:shadow-gold/30 md:inline-block"
         >
           Order Samples
-        </a>
+        </Link>
 
         <button
           type="button"
@@ -94,22 +95,22 @@ export default function Navbar() {
       >
         <div className="container-x flex flex-col gap-1 py-4">
           {links.map((l) => (
-            <a
+            <Link
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
               className="rounded-lg px-3 py-3 text-base font-medium text-espresso/85 transition-colors hover:bg-sand hover:text-espresso"
             >
               {l.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             onClick={() => setOpen(false)}
             className="mt-2 rounded-full bg-espresso px-5 py-3 text-center text-base font-semibold text-cream"
           >
             Order Samples
-          </a>
+          </Link>
         </div>
       </div>
     </header>

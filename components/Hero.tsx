@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="lg:col-span-7">
           <span className="inline-flex items-center gap-2 rounded-full border border-lime/40 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-lime backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-            Premium rice · Harvest 2026
+            Golden Sacks · Premium rice · Harvest 2026
           </span>
 
           <h1 className="mt-6 font-serif text-4xl font-medium leading-[1.05] tracking-tight text-cream text-balance sm:text-5xl lg:text-6xl xl:text-7xl">

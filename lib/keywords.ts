@@ -89,13 +89,22 @@ export const packSizeKeywords = [
 //   IR64 parboiled, Sona Masuri, Thai jasmine.
 
 // Where keywords are implemented:
-// - app/layout.tsx          → title, description, keywords meta, OG/Twitter
-// - components/Hero.tsx     → H1 + intro paragraph
-// - components/About.tsx    → H2 + body copy
-// - components/Products.tsx → H2 + product alt text
-// - components/Faq.tsx      → FAQPage schema (question phrasing = search queries)
-// - lib/data.ts             → product names/descriptions
-// - components/StructuredData.tsx → Organization/WebSite descriptions
+// - app/layout.tsx              → title, description, keywords meta, OG/Twitter
+// - app/page.tsx                → home ItemList catalog schema
+// - components/Hero.tsx         → H1 + intro paragraph (brand in eyebrow)
+// - components/About.tsx        → H2 + body copy
+// - components/Products.tsx     → H2 + product cards (links to /rice/[slug])
+// - components/Faq.tsx          → FAQPage schema (question phrasing = search queries)
+// - app/rice/page.tsx           → collection index (CollectionPage + ItemList)
+// - app/rice/[slug]/page.tsx    → product pages (Product + Offer + FAQ schema)
+// - app/locations/[city]/page.tsx → local/geo pages (Service + areaServed)
+// - app/guides/[slug]/page.tsx  → informational guides (Article + FAQ schema)
+// - lib/data.ts                 → product names/descriptions/slugs
+// - lib/catalog.ts              → per-product page copy, packs, cooking, FAQs
+// - lib/locations.ts            → city landing-page copy
+// - lib/guides.ts               → informational guide content
+// - lib/site.ts                 → brand name, alternate names (Goldensacks), NAP
+// - components/StructuredData.tsx → Organization/WebSite/LocalBusiness schema
 
 // Strategy notes:
 // - "Pishori rice" is the single biggest gap vs. Jumia/Naivas/Eastmatt —

@@ -1,6 +1,7 @@
 import { PHOTOS } from "./images";
 
 export type Product = {
+  slug: string;
   name: string;
   tagline: string;
   description: string;
@@ -12,6 +13,7 @@ export type Product = {
 
 export const products: Product[] = [
   {
+    slug: "mwea-pishori-rice",
     name: "Mwea Pishori",
     tagline: "Kenya's aromatic heirloom",
     description:
@@ -22,6 +24,7 @@ export const products: Product[] = [
     badge: "Kenyan favourite",
   },
   {
+    slug: "golden-basmati-rice",
     name: "Golden Basmati",
     tagline: "The flagship long grain",
     description:
@@ -32,6 +35,7 @@ export const products: Product[] = [
     badge: "Signature",
   },
   {
+    slug: "aromatic-jasmine-rice",
     name: "Aromatic Jasmine",
     tagline: "Soft, floral, fragrant",
     description:
@@ -41,6 +45,7 @@ export const products: Product[] = [
     photo: PHOTOS.bowlWhite,
   },
   {
+    slug: "long-grain-white-rice",
     name: "Long Grain White",
     tagline: "Clean, fluffy, versatile",
     description:
@@ -50,6 +55,7 @@ export const products: Product[] = [
     photo: PHOTOS.grainsMacro,
   },
   {
+    slug: "wholesome-brown-rice",
     name: "Wholesome Brown",
     tagline: "Nutrient-rich & nutty",
     description:
@@ -60,6 +66,7 @@ export const products: Product[] = [
     badge: "Wholegrain",
   },
   {
+    slug: "arborio-risotto-rice",
     name: "Arborio Risotto",
     tagline: "Creamy Italian classic",
     description:
@@ -69,6 +76,7 @@ export const products: Product[] = [
     photo: PHOTOS.bowlGold,
   },
   {
+    slug: "ruby-red-cargo-rice",
     name: "Ruby Red Cargo",
     tagline: "Bold colour, bold flavour",
     description:
